@@ -1,0 +1,9 @@
+r = sp.sqrt((x - a)**2 + (y - b)**2)
+
+phase = k / r
+
+
+expr = (
+    sp.cos(sp.pi * ((x - a) * sp.cos(phase))) - (y - b) * sp.sin(phase + a)
+    + sp.pi * ((x - a) * sp.sin(phase) + (y - b) * sp.cos(phase + b))
+)
